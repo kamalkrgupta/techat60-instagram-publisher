@@ -60,6 +60,66 @@
       "sha256": "1c6df67cff5a7c22605dbc9ec4bcf70980dac4d901482ed61ba12827155df24a",
       "bytes": 3756577,
       "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-xSDwH6K06gs-1c6df67cff5a7c22605dbc9ec4bcf70980dac4d901482ed61ba12827155df24a.mp4"
+    },
+    {
+      "number": 7,
+      "filename": "007 - usb-c.mp4",
+      "title": "What Does USB-C Actually Tell You About a Cable?",
+      "youtubeId": "P16SZw6Mnos",
+      "sha256": "e6835128f0a29b5295a3be3c9d2a8f0c211f2ef150041928510dec441cc7b1b6",
+      "bytes": 3868767,
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-P16SZw6Mnos-e6835128f0a29b5295a3be3c9d2a8f0c211f2ef150041928510dec441cc7b1b6.mp4",
+      "caption": "What Does USB-C Actually Tell You About a Cable?\n\nUSB-C describes the connector shape. Two cables that fit the same port can support different data speeds. Check the cable and device specs before choosing one for a transfer.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#USBC #USBExplained #TechTips"
+    },
+    {
+      "number": 8,
+      "filename": "008 - prompt-injection.mp4",
+      "title": "What Is Prompt Injection in AI?",
+      "youtubeId": "iq6X3rK4MnQ",
+      "sha256": "ad533750f7ecf5d86e12b34b3a24e7ad480025be3336a59d25db9340b6cf3573",
+      "bytes": 3999366,
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-iq6X3rK4MnQ-ad533750f7ecf5d86e12b34b3a24e7ad480025be3336a59d25db9340b6cf3573.mp4",
+      "caption": "What Is Prompt Injection in AI?\n\nText on a webpage can contain instructions aimed at an AI assistant. If you ask for a summary, treat the page as source material and confirm any action separately.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#PromptInjection #AISafety #AIAgents"
+    },
+    {
+      "number": 9,
+      "filename": "009 - ai-watermarks.mp4",
+      "title": "Can an AI Watermark Tell You Where Content Came From?",
+      "youtubeId": "KezWw164_cI",
+      "sha256": "e1672ea2a37824ab8c516fda9a7491768a7978de0c32bca568e0558b167d74ec",
+      "bytes": 3912597,
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-KezWw164_cI-e1672ea2a37824ab8c516fda9a7491768a7978de0c32bca568e0558b167d74ec.mp4",
+      "caption": "Can an AI Watermark Tell You Where Content Came From?\n\nAn AI watermark detector looks for a pattern it recognizes. The result tells you about that pattern. Check the source and edit history when provenance matters.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#AIWatermarks #ContentProvenance #AIExplained"
+    },
+    {
+      "number": 10,
+      "filename": "010 - semantic-search.mp4",
+      "title": "What Is Semantic Search? How Embeddings Find Related Results",
+      "youtubeId": "8L9U4DgDQNM",
+      "sha256": "918c5340e40fad8e89ed94900d639a0cf60aa911b6efad8868abd1220e74f131",
+      "bytes": 3968856,
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-8L9U4DgDQNM-918c5340e40fad8e89ed94900d639a0cf60aa911b6efad8868abd1220e74f131.mp4",
+      "caption": "What Is Semantic Search? How Embeddings Find Related Results\n\nSearch for a rainy trip and a note about wet weather may turn up. Semantic search uses embeddings to find related meaning across different wording. Check the result itself before using it.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#SemanticSearch #Embeddings #LearnAI"
+    },
+    {
+      "number": 11,
+      "filename": "011 - small-language-models.mp4",
+      "title": "What Is a Small Language Model? Two Everyday Examples",
+      "youtubeId": "cgF6ZsE0-TA",
+      "sha256": "5ff218081fd90cb7a8d9601f2f851f2e9f6fc35e0c30f5fdf1b0e60720a83de8",
+      "bytes": 3870025,
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-cgF6ZsE0-TA-5ff218081fd90cb7a8d9601f2f851f2e9f6fc35e0c30f5fdf1b0e60720a83de8.mp4",
+      "caption": "What Is a Small Language Model? Two Everyday Examples\n\nA small language model can help classify a message or rewrite a short passage. Try it on a few examples from your own task and check how accurate the results are.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#SmallLanguageModels #LearnAI #AITools"
+    },
+    {
+      "number": 12,
+      "filename": "012 - local-vs-cloud-ai.mp4",
+      "title": "Local AI vs. Cloud AI: Where Does Your Prompt Go?",
+      "youtubeId": "ToFx7CqzB5M",
+      "sha256": "7217c0b5c7023f95345265aa24518650ae22d2a625c960d9556aea29af4aaff0",
+      "bytes": 3811198,
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-ToFx7CqzB5M-7217c0b5c7023f95345265aa24518650ae22d2a625c960d9556aea29af4aaff0.mp4",
+      "caption": "Local AI vs. Cloud AI: Where Does Your Prompt Go?\n\nA downloaded model can process a note on your device. A cloud model handles the request remotely. Check whether the app also uses online features before sharing private information.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#LocalAI #CloudAI #OnDeviceAI"
     }
   ]
 }
