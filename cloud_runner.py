@@ -160,7 +160,8 @@ def main():
   wait=(target-c.now()).total_seconds()
   db.set('scheduled_waiter',json.dumps({'status':'PREPARING','publishAt':target.isoformat(),'sha256':args.expected_sha256,'run_id':os.environ.get('GITHUB_RUN_ID')}))
  captions=CaptionGenerator(c, curated={v['sha256']:v['caption'] for v in trending})
- publisher=Publisher(c,db,source_url=source_url,captions=captions)
+ thumb_offset_ms=candidate.get('thumb_offset_ms') if source_url else None
+ publisher=Publisher(c,db,source_url=source_url,captions=captions,thumb_offset_ms=thumb_offset_ms)
  if args.mode=='catchup':authorize_catchup(c,db,args.missed_date,args.expected_sha256,candidate)
  if args.mode!='catchup' and 0<wait<=16*60:
   staged=publisher.stage_next()

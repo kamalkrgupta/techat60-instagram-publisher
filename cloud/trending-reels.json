@@ -9,7 +9,8 @@
       "caption": "WebGPU Explained: How AI Runs in Your Browser\n\nWebGPU lets supported web apps use your GPU for computation. A compatible AI model can run on your device, with performance depending on the browser and hardware.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#WebGPU #BrowserAI #OnDeviceAI",
       "sha256": "d2cfc2b2253148d29cb119df28b8f14df4d2babf3728aad815f9a7b5301c32a3",
       "bytes": 4580991,
-      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-OITndaBo7DA-d2cfc2b2253148d29cb119df28b8f14df4d2babf3728aad815f9a7b5301c32a3.mp4"
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-OITndaBo7DA-d2cfc2b2253148d29cb119df28b8f14df4d2babf3728aad815f9a7b5301c32a3.mp4",
+      "thumb_offset_ms": 2000
     },
     {
       "number": 2,
@@ -19,7 +20,8 @@
       "caption": "Satellite Messaging: How Your Phone Connects Without a Cell Tower\n\nA compatible phone can send a message through a satellite and ground network. Availability depends on your device, carrier, location and view of the sky.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#SatelliteMessaging #MobileTech #SatelliteConnectivity",
       "sha256": "8f652cefd2cf514826b779f4edb7ca2ddd036b446eaa06c9f6fb0b847be75af9",
       "bytes": 4049872,
-      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-LaHg-DLtkGk-8f652cefd2cf514826b779f4edb7ca2ddd036b446eaa06c9f6fb0b847be75af9.mp4"
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-LaHg-DLtkGk-8f652cefd2cf514826b779f4edb7ca2ddd036b446eaa06c9f6fb0b847be75af9.mp4",
+      "thumb_offset_ms": 2000
     },
     {
       "number": 3,
@@ -29,7 +31,8 @@
       "caption": "Wi-Fi 7 Explained: What Is Multi-Link Operation?\n\nWi-Fi 7 can use multiple wireless links through Multi-Link Operation (MLO). A compatible router and device can use a less congested link when conditions allow.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#WiFi7 #MultiLinkOperation #HomeNetworking",
       "sha256": "9fd2ed18c9273939c02c9fbf2a2c6193cd5aaad4eaea40587cd2b44daa9a9b86",
       "bytes": 4008084,
-      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-9_F2twaF3wU-9fd2ed18c9273939c02c9fbf2a2c6193cd5aaad4eaea40587cd2b44daa9a9b86.mp4"
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-9_F2twaF3wU-9fd2ed18c9273939c02c9fbf2a2c6193cd5aaad4eaea40587cd2b44daa9a9b86.mp4",
+      "thumb_offset_ms": 2000
     },
     {
       "number": 4,
@@ -39,7 +42,8 @@
       "caption": "Auracast Explained: One Bluetooth Audio Broadcast, Many Listeners\n\nA compatible Auracast source can broadcast audio to multiple nearby receivers. Think of headphones tuning in to the audio from a public TV.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#Auracast #BluetoothLEAudio #WirelessAudio",
       "sha256": "01ed0de9f13efd090c76ef0a31b1141cd1b0f8ac2209e7dcd89a34fa1054b14d",
       "bytes": 4012066,
-      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-33CoAipp1IY-01ed0de9f13efd090c76ef0a31b1141cd1b0f8ac2209e7dcd89a34fa1054b14d.mp4"
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-33CoAipp1IY-01ed0de9f13efd090c76ef0a31b1141cd1b0f8ac2209e7dcd89a34fa1054b14d.mp4",
+      "thumb_offset_ms": 2000
     },
     {
       "number": 5,
@@ -49,7 +53,8 @@
       "caption": "CPU vs GPU vs NPU: What Does an AI Chip Do?\n\nAn NPU is built to accelerate supported neural-network tasks on a device. The CPU, GPU and NPU each handle different types of work depending on the app.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#NPU #OnDeviceAI #AIChips",
       "sha256": "e864fee076f7684cffee18ae03a75220049dbb687670f4954afe95acb67dc48e",
       "bytes": 4595865,
-      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-Tk7OJdGctAw-e864fee076f7684cffee18ae03a75220049dbb687670f4954afe95acb67dc48e.mp4"
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-Tk7OJdGctAw-e864fee076f7684cffee18ae03a75220049dbb687670f4954afe95acb67dc48e.mp4",
+      "thumb_offset_ms": 2000
     },
     {
       "number": 6,
@@ -59,7 +64,8 @@
       "caption": "AI Agents vs Chatbots: What Changes When AI Uses Tools?\n\nAn AI agent can work through a plan, use an available tool and check the result before choosing its next step. A tool-using workflow still benefits from clear limits and human review.\n\nFollow @tech_at_60 for more 60-second tech explainers.\n\n#AIAgents #Chatbots #AITools",
       "sha256": "1c6df67cff5a7c22605dbc9ec4bcf70980dac4d901482ed61ba12827155df24a",
       "bytes": 3756577,
-      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-xSDwH6K06gs-1c6df67cff5a7c22605dbc9ec4bcf70980dac4d901482ed61ba12827155df24a.mp4"
+      "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-xSDwH6K06gs-1c6df67cff5a7c22605dbc9ec4bcf70980dac4d901482ed61ba12827155df24a.mp4",
+      "thumb_offset_ms": 2000
     },
     {
       "number": 7,
@@ -69,7 +75,8 @@
       "sha256": "e6835128f0a29b5295a3be3c9d2a8f0c211f2ef150041928510dec441cc7b1b6",
       "bytes": 3868767,
       "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-P16SZw6Mnos-e6835128f0a29b5295a3be3c9d2a8f0c211f2ef150041928510dec441cc7b1b6.mp4",
-      "caption": "Same USB-C plug. Different speeds.\n\nBefore buying a USB-C cable for fast file transfers, check the data-rate rating on both the cable and your device.\n\nSave this for your next cable purchase. More explainers at @tech_at_60.\n\n#USBC #USBExplained #TechTips"
+      "caption": "Same USB-C plug. Different speeds.\n\nBefore buying a USB-C cable for fast file transfers, check the data-rate rating on both the cable and your device.\n\nSave this for your next cable purchase. More explainers at @tech_at_60.\n\n#USBC #USBExplained #TechTips",
+      "thumb_offset_ms": 2000
     },
     {
       "number": 8,
@@ -79,7 +86,8 @@
       "sha256": "ad533750f7ecf5d86e12b34b3a24e7ad480025be3336a59d25db9340b6cf3573",
       "bytes": 3999366,
       "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-iq6X3rK4MnQ-ad533750f7ecf5d86e12b34b3a24e7ad480025be3336a59d25db9340b6cf3573.mp4",
-      "caption": "Can a webpage tell your AI assistant what to do?\n\nA webpage can contain text aimed at the assistant. When you ask for a summary, review any proposed action separately before approving it.\n\nSend this to someone who uses AI to summarize webpages. More explainers at @tech_at_60.\n\n#PromptInjection #AISafety #AIAgents"
+      "caption": "Can a webpage tell your AI assistant what to do?\n\nA webpage can contain text aimed at the assistant. When you ask for a summary, review any proposed action separately before approving it.\n\nSend this to someone who uses AI to summarize webpages. More explainers at @tech_at_60.\n\n#PromptInjection #AISafety #AIAgents",
+      "thumb_offset_ms": 2000
     },
     {
       "number": 9,
@@ -89,7 +97,8 @@
       "sha256": "e1672ea2a37824ab8c516fda9a7491768a7978de0c32bca568e0558b167d74ec",
       "bytes": 3912597,
       "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-KezWw164_cI-e1672ea2a37824ab8c516fda9a7491768a7978de0c32bca568e0558b167d74ec.mp4",
-      "caption": "What can an AI watermark actually prove?\n\nAn AI watermark detector checks for a pattern it recognizes. When the source matters, check the original file and edit history too.\n\nSave this for the next time you verify an AI-generated image. More explainers at @tech_at_60.\n\n#AIWatermarks #ContentProvenance #AIExplained"
+      "caption": "What can an AI watermark actually prove?\n\nAn AI watermark detector checks for a pattern it recognizes. When the source matters, check the original file and edit history too.\n\nSave this for the next time you verify an AI-generated image. More explainers at @tech_at_60.\n\n#AIWatermarks #ContentProvenance #AIExplained",
+      "thumb_offset_ms": 2000
     },
     {
       "number": 10,
@@ -99,7 +108,8 @@
       "sha256": "918c5340e40fad8e89ed94900d639a0cf60aa911b6efad8868abd1220e74f131",
       "bytes": 3968856,
       "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-8L9U4DgDQNM-918c5340e40fad8e89ed94900d639a0cf60aa911b6efad8868abd1220e74f131.mp4",
-      "caption": "Search “rainy trip” and find “wet weekend.”\n\nSemantic search can connect different wording with similar meaning. It uses embeddings to find related results. Open the result and check that it answers your question.\n\nFollow @tech_at_60 for practical AI concepts in under a minute.\n\n#SemanticSearch #Embeddings #LearnAI"
+      "caption": "Search “rainy trip” and find “wet weekend.”\n\nSemantic search can connect different wording with similar meaning. It uses embeddings to find related results. Open the result and check that it answers your question.\n\nFollow @tech_at_60 for practical AI concepts in under a minute.\n\n#SemanticSearch #Embeddings #LearnAI",
+      "thumb_offset_ms": 2000
     },
     {
       "number": 11,
@@ -109,7 +119,8 @@
       "sha256": "5ff218081fd90cb7a8d9601f2f851f2e9f6fc35e0c30f5fdf1b0e60720a83de8",
       "bytes": 3870025,
       "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-cgF6ZsE0-TA-5ff218081fd90cb7a8d9601f2f851f2e9f6fc35e0c30f5fdf1b0e60720a83de8.mp4",
-      "caption": "Two jobs for a small language model: sort a message or rewrite a sentence.\n\nTry one narrow task with examples you can check. See which answers the model gets right before using it in a workflow.\n\nSave this as a quick test for your next AI tool. More explainers at @tech_at_60.\n\n#SmallLanguageModels #LearnAI #AITools"
+      "caption": "Two jobs for a small language model: sort a message or rewrite a sentence.\n\nTry one narrow task with examples you can check. See which answers the model gets right before using it in a workflow.\n\nSave this as a quick test for your next AI tool. More explainers at @tech_at_60.\n\n#SmallLanguageModels #LearnAI #AITools",
+      "thumb_offset_ms": 2000
     },
     {
       "number": 12,
@@ -119,7 +130,8 @@
       "sha256": "7217c0b5c7023f95345265aa24518650ae22d2a625c960d9556aea29af4aaff0",
       "bytes": 3811198,
       "download_url": "https://github.com/kamalkrgupta/techat60-instagram-publisher/releases/download/reel-inputs/tech-short-ToFx7CqzB5M-7217c0b5c7023f95345265aa24518650ae22d2a625c960d9556aea29af4aaff0.mp4",
-      "caption": "Does your AI prompt leave your device?\n\nA downloaded model can process a note on your device. Cloud AI handles the request remotely. Check the app’s online features before entering private information.\n\nFollow @tech_at_60 for practical tips on how AI tools handle your data.\n\n#LocalAI #CloudAI #OnDeviceAI"
+      "caption": "Does your AI prompt leave your device?\n\nA downloaded model can process a note on your device. Cloud AI handles the request remotely. Check the app’s online features before entering private information.\n\nFollow @tech_at_60 for practical tips on how AI tools handle your data.\n\n#LocalAI #CloudAI #OnDeviceAI",
+      "thumb_offset_ms": 2000
     }
   ]
 }

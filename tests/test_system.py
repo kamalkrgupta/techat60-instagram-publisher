@@ -77,6 +77,15 @@ class CaptionTests(Base):
 class TransportTests(Base):
  def test_create_uses_official_resumable_fields(self):
   client=MetaClient(self.config);client.request=Mock(return_value={'id':'c','uri':'https://rupload.facebook.com/ig-api-upload/v26.0/c'});client.create('caption');data=client.request.call_args.kwargs['data'];self.assertEqual(data['upload_type'],'resumable');self.assertEqual(data['media_type'],'REELS');self.assertNotIn('video_url',data)
+ def test_hosted_reel_uses_selected_cover_frame(self):
+  client=MetaClient(self.config)
+  client.request=Mock(return_value={'id':'container'})
+  url='https://github.com/owner/reels/releases/download/reel-inputs/short.mp4'
+  self.assertEqual(client.create_url(url,'caption',thumb_offset_ms=2000),'container')
+  self.assertEqual(client.request.call_args.kwargs['data']['thumb_offset'],'2000')
+  client.create_url(url,'caption')
+  self.assertNotIn('thumb_offset',client.request.call_args.kwargs['data'])
+
  def test_binary_stream_uses_documented_headers(self):
   session=Mock();session.post.return_value.status_code=200;session.post.return_value.json.return_value={'success':True};client=MetaClient(self.config,session)
   client.upload('https://rupload.facebook.com/ig-api-upload/v26.0/c',self.path);kw=session.post.call_args.kwargs;self.assertEqual(kw['headers']['Authorization'],'OAuth SECRET_TOKEN');self.assertEqual(kw['headers']['offset'],'0');self.assertEqual(kw['headers']['file_size'],str(self.path.stat().st_size));self.assertFalse(kw['allow_redirects']);self.assertTrue(hasattr(kw['data'],'read'))

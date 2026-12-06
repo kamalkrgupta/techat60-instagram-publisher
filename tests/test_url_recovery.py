@@ -7,8 +7,8 @@ class UrlRecoveryTests(Base):
  def test_hosted_recovery_does_not_send_binary_upload(self):
   job=self.ready_job();job=self.db.update(job['id'],'FAILED');meta=self.fake_meta();meta.create_url.return_value='url-container';meta.wait_finished.return_value='FINISHED'
   url='https://github.com/owner/repo/releases/download/reel-inputs/video.mp4'
-  with patch('publisher.validate_video',return_value={}):result=Publisher(self.config,self.db,meta,source_url=url).prepare_private(job)
-  self.assertEqual(result['status'],'READY');self.assertIsNone(result['upload_uri']);meta.upload.assert_not_called();meta.create.assert_not_called();meta.publish.assert_not_called();meta.create_url.assert_called_once_with(url,job['caption'])
+  with patch('publisher.validate_video',return_value={}):result=Publisher(self.config,self.db,meta,source_url=url,thumb_offset_ms=2000).prepare_private(job)
+  self.assertEqual(result['status'],'READY');self.assertIsNone(result['upload_uri']);meta.upload.assert_not_called();meta.create.assert_not_called();meta.publish.assert_not_called();meta.create_url.assert_called_once_with(url,job['caption'],thumb_offset_ms=2000)
  def test_staged_reel_publishes_once_and_reports_permalink_at_8pm(self):
   self.config.publish_time='20:00'
   self.config.publish_backend='github-actions'

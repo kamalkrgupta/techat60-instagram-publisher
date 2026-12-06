@@ -12,7 +12,13 @@ from caption_generator import CaptionGenerator
 from reel_queue import sync_queue
 from scheduled_reel import planned_caption
 class Publisher:
- def __init__(self,c,db,meta=None,captions=None,source_url=None):self.c=c;self.db=db;self.meta=meta or MetaClient(c);self.captions=captions or CaptionGenerator(c);self.source_url=source_url
+ def __init__(self,c,db,meta=None,captions=None,source_url=None,thumb_offset_ms=None):
+  self.c=c
+  self.db=db
+  self.meta=meta or MetaClient(c)
+  self.captions=captions or CaptionGenerator(c)
+  self.source_url=source_url
+  self.thumb_offset_ms=thumb_offset_ms
  def reconcile(self,job):
   """READ only at Meta. Never resend media_publish after an uncertain response."""
   if job.get('media_id'):
@@ -66,7 +72,7 @@ class Publisher:
    try:
     if self.source_url:
      validate_video(Video(Path(job['filename']),0,'',job['sha256']))
-     container=self.meta.create_url(self.source_url,job['caption']);uri=None
+     container=self.meta.create_url(self.source_url,job['caption'],thumb_offset_ms=self.thumb_offset_ms);uri=None
     else:container,uri=self.meta.create(job['caption'])
    except Exception:
     self.db.update(job['id'],'CREATE_UNKNOWN',error='Container creation outcome unknown. No publication was requested.');raise
