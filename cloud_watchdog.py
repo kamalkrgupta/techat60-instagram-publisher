@@ -3,7 +3,8 @@ from datetime import datetime, timedelta
 
 def dispatch_if_due(api, config, db, has_candidate):
  if config.publish_backend!='github-actions' or not config.schedule_active():return {'status':'WATCHDOG_INACTIVE'}
- now=config.now();target=now.replace(hour=19,minute=0,second=0,microsecond=0)
+ # The cloud runner targets 20:00 even when the inactive local publisher uses 19:00.
+ now=config.now();target=now.replace(hour=20,minute=0,second=0,microsecond=0)
  if not target-timedelta(hours=5.5)<=now<=target+timedelta(minutes=config.grace_minutes):return {'status':'WATCHDOG_OUTSIDE_WINDOW'}
  if db.used_day(now.date().isoformat()):return {'status':'WATCHDOG_ALREADY_PUBLISHED'}
  if not has_candidate:return {'status':'WATCHDOG_QUEUE_EMPTY'}
