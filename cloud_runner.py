@@ -101,7 +101,8 @@ def main():
  by_hash={v['sha256']:v for v in entries+trending}
  pending=db.pending();needed={j['sha256'] for j in pending}
  if args.mode in ('publish','check'):
-  pool=trending
+  # Prefer curated Reels, then resume numbered lessons in order.
+  pool=trending+entries
  else:
   pool=entries+trending
  used=db.published_hashes()
@@ -122,14 +123,14 @@ def main():
   secure_json(c.root/'publication-approval.json',{'approved':True,'account_id':c.account_id})
  if args.mode=='check':
   result=check(c,db)
-  result['hosted_video_count']=len(entries);result['durable_state_restored']=True;result['publications']=len(db.history());result['meta_mutations']=0;result['next_trending_video']=candidate.get('title') if candidate else None;result['publish_time_ist']=c.publish_time
+  result['hosted_video_count']=len(entries);result['durable_state_restored']=True;result['publications']=len(db.history());result['meta_mutations']=0;result['remaining_unique_videos']=len(set(by_hash)-used);result['next_trending_video']=candidate.get('title') if candidate else None;result['publish_time_ist']=c.publish_time
   print(json.dumps(result,indent=2));
   if not result.get('meta',{}).get('valid') or not result.get('meta',{}).get('expiration_verified') or result.get('selection_hold'):return 2
   return 0
  if not enabled:
   print(json.dumps({'status':'CLOUD_PUBLISH_DISABLED','hosted_video_count':len(entries)}));return 0
  if args.mode=='publish' and not candidate:
-  print(json.dumps({'status':'TRENDING_QUEUE_EMPTY'}));return 2
+  print(json.dumps({'status':'REEL_QUEUE_EMPTY'}));return 2
  # Every critical ledger commit is encrypted and persisted BEFORE control returns to Meta calls.
  db.on_commit=lambda:store.persist(db)
  store.persist(db)
