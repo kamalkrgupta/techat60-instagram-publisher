@@ -38,6 +38,12 @@ def wait_for_daily_slot(c,db,candidate,preflight,sleep=time.sleep):
  wait=(target-now).total_seconds()
  if not candidate or db.used_day(now.date().isoformat()) or not 0<wait<=5.5*3600:return False
  report=preflight()
+ meta=report.get('meta',{})
+ if 'code 190, subcode 463' in str(meta.get('error','')):
+  print('::error::Facebook session expired. Reauthorize and renew META_ACCESS_TOKEN locally and in GitHub Actions.',flush=True)
+  raise CloudStateError('Facebook session expired (190/463).')
+ if meta.get('valid') and any('within seven days' in w for w in meta.get('warnings',[])):
+  print('::warning::Meta authorization expires within seven days. Renew META_ACCESS_TOKEN locally and in GitHub Actions.',flush=True)
  if not report.get('meta',{}).get('valid') or not report.get('meta',{}).get('expiration_verified') or report.get('selection_hold'):
   raise CloudStateError('Daily waiter preflight failed; inspect the read-only account/source check.')
  db.set('scheduled_waiter',json.dumps({'status':'WAITING','publishAt':target.isoformat(),'sha256':candidate['sha256'],'run_id':os.environ.get('GITHUB_RUN_ID'),'kind':'daily'}))
